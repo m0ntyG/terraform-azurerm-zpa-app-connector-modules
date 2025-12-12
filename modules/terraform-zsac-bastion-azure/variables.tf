@@ -45,7 +45,7 @@ variable "ssh_key" {
 variable "instance_size" {
   type        = string
   description = "The Azure image type/size"
-  default     = "Standard_B1s"
+  default     = "Standard_B2ats_v2"
 }
 
 variable "instance_image_publisher" {
