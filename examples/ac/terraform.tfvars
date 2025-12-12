@@ -71,6 +71,7 @@ custom_name = "custom-name"
 
 #acvm_instance_type                         = "Standard_D4as_v5"
 #acvm_instance_type                         = "Standard_D4s_v5"
+#acvm_instance_type                         = "Standard_D4s_v3"
 #acvm_instance_type                         = "Standard_F4s_v2"
 
 ## 7. The number of App Connector appliances to provision. Each incremental App Connector will be created in alternating 
